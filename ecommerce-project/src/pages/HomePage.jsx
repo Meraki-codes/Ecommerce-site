@@ -1,4 +1,4 @@
-import { Header } from "../assets/components/Header";
+import { Header } from "../components/Header";
 import { products } from "../../starting-code/data/products";
 import "./HomePage.css";
 
